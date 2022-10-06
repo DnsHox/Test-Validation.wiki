@@ -9,3 +9,5 @@ Es gibt drei Prozesskategorien:
 * Unterstützende Lebenszyklusprozesse
 
 Jeder Prozess ist in Form einer Zweckerklärung beschrieben. Jede dieser Zweckerklärungen enthält funktionale einzigartige Ziele des Prozesses in einer bestimmten Umgebung. Für jede Zweckerklärung existiert eine Art Liste, mit den zu erwartenden Ergebnissen.  
+
+## Primäre Lebenszyklusprozesse
