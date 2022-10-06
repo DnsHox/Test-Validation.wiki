@@ -18,4 +18,5 @@ tailored - zugeschnitten
 
 #Begriffe
 Framework - ist eine Grundstruktur bzw. ein Rahmenwerk
+
 Attribute - Eigenschaften
