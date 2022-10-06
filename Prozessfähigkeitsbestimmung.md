@@ -1,5 +1,5 @@
 # Prozess-Referenzmodell
-Prozesse sind unterteilt nach:
+Prozesse sind unterteilt in:
 * Prozess Kategorie
 * Prozessgruppen, gemäß ihrer ausgeführten Funktion
 
@@ -10,4 +10,13 @@ Es gibt drei Prozesskategorien:
 
 Jeder Prozess ist in Form einer Zweckerklärung beschrieben. Jede dieser Zweckerklärungen enthält funktionale einzigartige Ziele des Prozesses in einer bestimmten Umgebung. Für jede Zweckerklärung existiert eine Art Liste, mit den zu erwartenden Ergebnissen.  
 
-## Primäre Lebenszyklusprozesse
+## Kategorie Primäre Lebenszyklusprozesse
+Diese besteht aus Prozessen, die nach Auslieferung vom Kunden, oder vom Zulieferer während des Entwicklungsprozesses genutzt werden können, oder auch zum testen, optimieren, etc..
+
+Die primären Lebenszyklusprozesse (_Acquisition process group, ACQ_) werden vom Kunden angewendet, um das jeweilige Produkt, oder aber auch einen Service zu erhalten. Dabei geht es im wesentlichen um administrative Dinge und Organisation.
+
+Die Zulieferer Gruppe (_Supply process group, SPL_), besteht aus Prozessen, der Lieferung von Produkten und Dienstleistungen dienen. Diese werden vom Lieferanten ausgeführt.
+
+Die Systemtechnik Gruppe(_System Engineering group, SYS_) besteht aus Prozessen, welche sich sowohl mit der Erhebung und dem Management Kunden-, als auch mit der internen Anforderungen und der Definition der Systemarchitektur, sowie der Integration und dem Testen auf Systemebene befassen.
+
+Die Softwaretechnik Gruppe(_System Engineering group, SWE_) **Hier weiter**
