@@ -6,3 +6,4 @@ Ist die erste Dimension der Prozessfähigkeitsbestimmung. Zu deren Inhalt gehör
 * Prozessergebnisse
 # Measurement Framework
 Ist die zweite Dimension der Prozessfähigkeitsbestimmung. Sie stellt messbare Werte und solche die messtechnischen Charakter haben bereit. 
+## Test
