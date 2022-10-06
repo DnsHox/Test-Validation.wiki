@@ -16,7 +16,7 @@ scope - Umfang | subsequent - anschließend | subdivided - unterteilt |
 
 tailored - zugeschnitten
 
-#Begriffe
+# Begriffe
 Framework - ist eine Grundstruktur bzw. ein Rahmenwerk
 
 Attribute - Eigenschaften
