@@ -1,5 +1,5 @@
 # Eng-De
-accordance - Übereinstimmung | assessment - Bewertung | against a - anhand eines/einer... | appropriate - angemessen
+accordance - Übereinstimmung | according - gemäß | assessment - Bewertung | against a - anhand eines/einer... | appropriate - angemessen
 
 beyond - darüber hinaus
 
