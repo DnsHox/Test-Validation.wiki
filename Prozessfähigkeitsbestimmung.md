@@ -1,3 +1,11 @@
+# Umfang 
+Die Prozessfähigkeitsbestimmung basiert auf einer zweidimensionalen Grundstruktur...
+## ... der Prozess-Dimension, zu der zählen:
+* Adresse und Umfang
+* Verarbeitungszweck
+* Prozessergebnisse
+## ... und der Fähigkeits-Dimension,
+ist die zweite Dimension der Prozessfähigkeitsbestimmung. Sie stellt messbare Werte und solche die messtechnischen Charakter haben bereit. 
 # Prozess-Referenzmodell
 Prozesse sind unterteilt in:
 * Prozess Kategorie
