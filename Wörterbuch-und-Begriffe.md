@@ -1,5 +1,5 @@
 # Eng-De
-accordance - Übereinstimmung | according - gemäß | assessment - Bewertung | against a - anhand eines/einer... | appropriate - angemessen | associated - damit verbunden acquiring - erwerben |
+accordance - Übereinstimmung | according - gemäß | assessment - Bewertung | against a - anhand eines/einer... | appropriate - angemessen | associated - damit verbunden | acquiring - erwerben |
 
 beyond - darüber hinaus
 
