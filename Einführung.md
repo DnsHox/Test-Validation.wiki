@@ -1,4 +1,5 @@
-
+# Umfang 
+Prozessbewertung ist eine Bewertung von Organisationseinheiten, anhand eines Prozessbewertungsmodells.
 Die Prozessfähigkeitsbestimmung basiert auf einer zweidimensionalen Grundstruktur.
 # Dimension Prozess-Referenzmodell
 Ist die erste Dimension der Prozessfähigkeitsbestimmung. Zu deren Inhalt gehören:
