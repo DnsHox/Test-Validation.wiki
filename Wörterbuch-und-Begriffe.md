@@ -1,31 +1,46 @@
 # Eng-De
-accordance - Übereinstimmung | according - gemäß | assessment - Bewertung | against a - anhand eines/einer... | appropriate - angemessen | associated - damit verbunden | acquiring - erwerben |
-
+## a
+accordance - Übereinstimmung | according - gemäß | assessment - Bewertung | against a - anhand eines/einer... | appropriate - angemessen | associated - damit verbunden | acquiring - erwerben | asset - Ressource/Anlage | assessor - Gutachter | apply for - beantragen | among other things - unter anderem | adresses - ansprechen/spricht an | approach - Annäherung | absent - abwesend | accumulating - ansammeln | 
+## b
 beyond - darüber hinaus
-
-capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung | consists - besteht aus | 
+## c
+capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung | consists - besteht aus | corresponding - dazugehörigen | covers - deckt ab/abdecken | constitute - bilden | 
 > to be considered - ist zu berücksichtigen
-
+## d
 derived - abgeleitet | 
-
-elicitation - Erhebung
-
-further - des Weiteren | 
-
-intent - Absicht/vorsehen | improvement - Verbesserung | incorporated - eingebaut | life cycle process - Lebenszyklusprozess | 
-
-monitoring - überwachen | 
-
-objectives - Ziele | 
-
-process capability determination - Prozessfähigkeitsbestimmung | purpose - Zweck | proposals - Vorschläge | 
+## e
+elicitation - Erhebung | employ - beschäftigen | exploit - ausbeuten | extent of archivement - Umfang der Leistung/Erfüllungsgrad/Erfüllung | evidence - Beweis | evidence of an approach - Hinweise auf einen Ansatz | examination - Untersuchung | obtain - erhalten | established - etabliert | exclusively - ausschließlich |
+> may be employed - kann/darf beschäftigt werden | evidence kann je nach Kontext auch Nachweis heißen | 
+## f
+further - des Weiteren | feature - merkmal/besonderheit | fullfillment - Erfüllung | 
+## g
+guidance - Orientierungshilfe | 
+## i
+intent - Absicht/vorsehen | improvement - Verbesserung | incorporated - eingebaut | life cycle process - Lebenszyklusprozess | instantaited - instanziert | 
+## j
+judgement - Urteil | 
+## m
+monitoring - überwachen | major enhancement - große Verbesserung | mandatory - obligatorisch | 
+## n 
+necessary - notwendig |  
+## o
+objectives - Ziele | Organisational Unit - Organisationseinheit | opportunity - Gelegenheit | 
+## p
+process capability determination - Prozessfähigkeitsbestimmung | purpose - Zweck | proposals - Vorschläge | predictively - vorrausschauend | process achievement - Prozesserfolge | 
 > purpose statement - Zweckerklärung
-
-responding - reagieren | 
-
-scope - Umfang | subsequent - anschließend | subdivided - unterteilt | supply - liefern |  
-
+## r
+responding - reagieren | rating - Bewertung | representet by means of a rating - durch ein Rating dargestellt | related to - in Verbindung mit | 
+## s
+scope - Umfang | subsequent - anschließend | subdivided - unterteilt | supply - liefern |  scale of achievment - Maßstab der Leistung | 
+## t
 tailored - zugeschnitten
+## v
+various - verschiedene | 
+## w
+weakness - Schwäche | 
+
+## z
+testimony - Zeugnis | 
 
 # Begriffe
 Framework - ist eine Grundstruktur bzw. ein Rahmenwerk
