@@ -8,7 +8,7 @@ Es gibt drei Prozesskategorien:
 * Organisatorische Lebenszyklusprozesse
 * Unterstützende Lebenszyklusprozesse
 
-Jeder Prozess ist in Form einer Zweckerklärung beschrieben. Jede dieser Zweckerklärungen enthält funktionale einzigartige Ziele des Prozesses in einer bestimmten Umgebung. Für jede Zweckerklärung existiert eine Art Liste, mit den zu erwartenden Ergebnissen.  
+Jeder Prozess ist in Form einer Zweckerklärung beschrieben. Jede dieser Zweckerklärungen enthält funktionale einzigartige Ziele des Prozesses in einer bestimmten Umgebung. Für jede Zweckerklärung existiert eine Art Liste, mit den zu erwartenden Ergebnissen. Bei der Prozessbewertung geht es um eine Bewertung von Organisationseinheiten eines Prozesses, anhand eines Prozessbewertungsmodells. 
 
 ## Kategorie Primäre Lebenszyklusprozesse
 Diese besteht aus Prozessen, die nach Auslieferung vom Kunden, oder vom Zulieferer während des Entwicklungsprozesses genutzt werden können, oder auch zum testen, optimieren, etc..
