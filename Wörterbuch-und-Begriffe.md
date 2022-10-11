@@ -9,7 +9,7 @@ capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung
 ## d
 derived - abgeleitet | 
 ## e
-elicitation - Erhebung | employ - beschäftigen | exploit - ausbeuten | extent of archivement - Umfang der Leistung/Erfüllungsgrad/Erfüllung | evidence - Beweis | evidence of an approach - Hinweise auf einen Ansatz | examination - Untersuchung | obtain - erhalten | established - etabliert | exclusively - ausschließlich |
+elicitation - Erhebung | employ - beschäftigen | exploit - ausbeuten | extent of archivement - Umfang der Leistung/Erfüllungsgrad/Erfüllung | evidence - Beweis | evidence of an approach - Hinweise auf einen Ansatz | examination - Untersuchung | established - etabliert | exclusively - ausschließlich |
 > may be employed - kann/darf beschäftigt werden | evidence kann je nach Kontext auch Nachweis heißen | 
 ## f
 further - des Weiteren | feature - merkmal/besonderheit | fullfillment - Erfüllung | 
@@ -24,7 +24,7 @@ monitoring - überwachen | major enhancement - große Verbesserung | mandatory -
 ## n 
 necessary - notwendig |  
 ## o
-objectives - Ziele | Organisational Unit - Organisationseinheit | opportunity - Gelegenheit | 
+objectives - Ziele | Organisational Unit - Organisationseinheit | opportunity - Gelegenheit |  obtain - erhalten | 
 ## p
 process capability determination - Prozessfähigkeitsbestimmung | purpose - Zweck | proposals - Vorschläge | predictively - vorrausschauend | process achievement - Prozesserfolge | 
 > purpose statement - Zweckerklärung
