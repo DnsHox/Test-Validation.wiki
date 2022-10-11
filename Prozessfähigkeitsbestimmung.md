@@ -55,6 +55,8 @@ partially und Largely achieved werden zur weiteren Eingrenzung mit den Zusätzen
 - um das bewerten zu können erhält ein Assessment objektive Beweise, welche z.B. aus Untersuchungen der bewerteten Prozesse kommen können.
 
 Die Indikatoren sind:
+- Prozessperformance Indikatoren, welche ausschließlich dem Fähigkeitslevel eins zugeordnet werden.
+- Prozessfähigkeitsindikatoren, die den Fähigkeitsleveln zwei, bis fünf zugeordnet werden.
 
 
 **Hier weiter**
