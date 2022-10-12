@@ -1,10 +1,10 @@
 # Eng-De
 ## a
-accordance - Übereinstimmung | according - gemäß | assessment - Bewertung | against a - anhand eines/einer... | appropriate - angemessen | associated - damit verbunden | acquiring - erwerben | asset - Ressource/Anlage | assessor - Gutachter | apply for - beantragen | among other things - unter anderem | adresses - ansprechen/spricht an | approach - Annäherung | absent - abwesend | accumulating - ansammeln | 
+accordance - Übereinstimmung | according - gemäß | assessment - Bewertung | against a - anhand eines/einer... | appropriate - angemessen | associated - damit verbunden | acquiring - erwerben | asset - Ressource/Anlage | assessor - Gutachter | apply for - beantragen | among other things - unter anderem | adresses - ansprechen/spricht an | approach - Annäherung | absent - abwesend | accumulating - ansammeln | agreed requirements - vereinbarte Anforderungen | 
 ## b
 beyond - darüber hinaus
 ## c
-capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung | consists - besteht aus | corresponding - dazugehörigen | covers - deckt ab/abdecken | constitute - bilden | 
+capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung | consists - besteht aus | corresponding - dazugehörigen | covers - deckt ab/abdecken | constitute - bilden | change mechanism - Änderungsmechanismus | 
 > to be considered - ist zu berücksichtigen
 ## d
 derived - abgeleitet | 
@@ -14,7 +14,7 @@ elicitation - Erhebung | employ - beschäftigen | exploit - ausbeuten | extent o
 ## f
 further - des Weiteren | feature - merkmal/besonderheit | fullfillment - Erfüllung | 
 ## g
-guidance - Orientierungshilfe | 
+guidance - Orientierungshilfe | gather - versammeln |  
 ## i
 intent - Absicht/vorsehen | improvement - Verbesserung | incorporated - eingebaut | life cycle process - Lebenszyklusprozess | instantaited - instanziert | 
 ## j
@@ -31,7 +31,7 @@ process capability determination - Prozessfähigkeitsbestimmung | purpose - Zwec
 ## r
 responding - reagieren | rating - Bewertung | representet by means of a rating - durch ein Rating dargestellt | related to - in Verbindung mit | 
 ## s
-scope - Umfang | subsequent - anschließend | subdivided - unterteilt | supply - liefern |  scale of achievment - Maßstab der Leistung | 
+scope - Umfang | subsequent - anschließend | subdivided - unterteilt | supply - liefern |  scale of achievment - Maßstab der Leistung | stakeholder - Interessengruppe | 
 ## t
 tailored - zugeschnitten
 ## v
