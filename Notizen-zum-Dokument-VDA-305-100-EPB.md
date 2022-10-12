@@ -1,0 +1,1 @@
+- Der Parking Brake Controller _(PBC)_ ist eine speziell für den Parking Brake Actuator zugeschnittene Softwarekomponente. 
