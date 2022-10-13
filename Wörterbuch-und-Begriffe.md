@@ -1,24 +1,28 @@
 # Eng-De
 ## a
-accordance - Übereinstimmung | according - gemäß | assessment - Bewertung | against a - anhand eines/einer... | appropriate - angemessen | associated - damit verbunden | acquiring - erwerben | asset - Ressource/Anlage | assessor - Gutachter | apply for - beantragen | among other things - unter anderem | adresses - ansprechen/spricht an | approach - Annäherung | absent - abwesend | accumulating - ansammeln | agreed requirements - vereinbarte Anforderungen | allocation - Zuweisung | 
+accordance - Übereinstimmung | according - gemäß | assessment - Bewertung | against a - anhand eines/einer... | appropriate - angemessen | associated - damit verbunden | acquiring - erwerben | asset - Ressource/Anlage | assessor - Gutachter | apply for - beantragen | among other things - unter anderem | adresses - ansprechen/spricht an | approach - Annäherung | absent - abwesend | accumulating - ansammeln | agreed requirements - vereinbarte Anforderungen | allocation - Zuweisung | ability - Fähigkeit | approval - Genehmigung | attained
+> approval of - Freigabemöglichkeit für | 
 ## b
 beyond - darüber hinaus
 ## c
-capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung | consists - besteht aus | corresponding - dazugehörigen | covers - deckt ab/abdecken | constitute - bilden | change mechanism - Änderungsmechanismus | constraits - Einschränkungen | 
+capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung | consists - besteht aus | corresponding - dazugehörigen | covers - deckt ab/abdecken | constitute - bilden | change mechanism - Änderungsmechanismus | constraits - Einschränkungen | clamping force - Klemmkraft | 
 > to be considered - ist zu berücksichtigen
 ## d
 derived - abgeleitet | distinguish - unterscheiden | 
 ## e
-elicitation - Erhebung | employ - beschäftigen | exploit - ausbeuten | extent of archivement - Umfang der Leistung/Erfüllungsgrad/Erfüllung | evidence - Beweis | evidence of an approach - Hinweise auf einen Ansatz | examination - Untersuchung | established - etabliert | exclusively - ausschließlich | extent - Erfüllungsgrad | 
+elicitation - Erhebung | employ - beschäftigen | exploit - ausbeuten | extent of archivement - Umfang der Leistung/Erfüllungsgrad/Erfüllung | evidence - Beweis | evidence of an approach - Hinweise auf einen Ansatz | examination - Untersuchung | established - etabliert | exclusively - ausschließlich | extent - Erfüllungsgrad | encapsulation - Verkapselung | 
 > may be employed - kann/darf beschäftigt werden | evidence kann je nach Kontext auch Nachweis heißen | 
 ## f
-further - des Weiteren/weiter(e) | feature - merkmal/besonderheit | fullfillment - Erfüllung | 
+further/furthermore - des Weiteren/weiter(e) | feature - merkmal/besonderheit | fullfillment - Erfüllung | 
 ## g
 guidance - Orientierungshilfe | gather - versammeln |  
 ## i
-intent - Absicht/vorsehen | improvement - Verbesserung | incorporated - eingebaut | life cycle process - Lebenszyklusprozess | instantaited - instanziert | inaccuracies - Ungenauigkeiten | independent - unabhängig | in addition to - zusätzlich zu/neben dem | 
+intent - Absicht/vorsehen | improvement - Verbesserung | incorporated - eingebaut | life cycle process - Lebenszyklusprozess | instantaited - instanziert | inaccuracies - Ungenauigkeiten | independent - unabhängig | in addition to - zusätzlich zu/neben dem | incline - neigen
+> inclined surfaces - geneigte Flächen | 
 ## j
 judgement - Urteil | jointly - gemeinsam | 
+## l
+legal requirements - gesetzliche Anforderungen | lies with - liegt bei/beim | 
 ## m
 monitoring - überwachen | major enhancement - große Verbesserung | mandatory - obligatorisch | 
 ## n 
@@ -26,18 +30,19 @@ necessary - notwendig |
 ## o
 objectives - Ziele | Organisational Unit - Organisationseinheit | opportunity - Gelegenheit |  obtain - erhalten | 
 ## p
-process capability determination - Prozessfähigkeitsbestimmung | purpose - Zweck | proposals - Vorschläge | predictively - vorrausschauend | process achievement - Prozesserfolge | permit - erlauben |
-> purpose statement - Zweckerklärung
+process capability determination - Prozessfähigkeitsbestimmung | purpose - Zweck | proposals - Vorschläge | predictively - vorrausschauend | process achievement - Prozesserfolge | permit - erlauben | prerequisite - Voraussetzung | proper - richtig | 
+> purpose statement - Zweckerklärung | proper release - richtige Freigabe | 
 ## r
 responding - reagieren | rating - Bewertung | representet by means of a rating - durch ein Rating dargestellt | related to - in Verbindung mit | recommendation - Empfehlung | restrict - beschränken | 
 ## s
-scope - Umfang | subsequent - anschließend | subdivided - unterteilt | supply - liefern |  scale of achievment - Maßstab der Leistung | stakeholder - Interessengruppe | 
+scope - Umfang | subsequent - anschließend | subdivided - unterteilt | supply - liefern |  scale of achievment - Maßstab der Leistung | stakeholder - Interessengruppe | satisfy - erfüllen | service Brake - Betriebsbremse | saveguarding Functions - Sicherungsfunktionen | stipulate - vorschreiben | 
 ## t
 tailored - zugeschnitten | to date - bis heute/bisher
 ## v
 various - verschiedene | 
 ## w
-weakness - Schwäche | 
+weakness - Schwäche | within which - innerhalb welcher | 
+> within - innerhalb | 
 
 ## z
 testimony - Zeugnis | 
