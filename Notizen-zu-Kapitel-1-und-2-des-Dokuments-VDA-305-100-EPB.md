@@ -1,10 +1,10 @@
-# Vorab
+# Kapitel 1: Vorab
 Die Integration meint hier das softwareseitige einbringen einer EPB in ein ESC System. 
 
 - Der Parking Brake Controller _(PBC)_ ist eine speziell für den Parking Brake Actuator zugeschnittene Softwarekomponente. 
 - der HOST (in unserem Fall das IDB) beinhaltet die Leistungselektronik und notwendige Peripherie und steuert die erlebbaren Funktionen. 
 
-# zum EPB System gehören:
+# Kapitel 2: zum EPB System gehören:
 - Radbremsen, inkl. der notwendigen Aktuatoren
 - PBC zur Ansteuerung der Parking Brake Aktuatoren
 - HOST Software für die erlebbaren Funktionen, inkl. Peripherie
