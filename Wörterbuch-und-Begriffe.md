@@ -1,6 +1,6 @@
 # Eng-De
 ## a
-accordance - Übereinstimmung | according - gemäß | assessment - Bewertung | against a - anhand eines/einer... | appropriate - angemessen | associated - damit verbunden | acquiring - erwerben | asset - Ressource/Anlage | assessor - Gutachter | apply for - beantragen | among other things - unter anderem | adresses - ansprechen/spricht an | approach - Annäherung | absent - abwesend | accumulating - ansammeln | agreed requirements - vereinbarte Anforderungen | allocation - Zuweisung | ability - Fähigkeit | approval - Genehmigung | attained
+accordance - Übereinstimmung | according - gemäß | assessment - Bewertung | against a - anhand eines/einer... | appropriate - angemessen | associated - damit verbunden | acquiring - erwerben | asset - Ressource/Anlage | assessor - Gutachter | apply for - beantragen | among other things - unter anderem | adresses - ansprechen/spricht an | approach - Annäherung | absent - abwesend | accumulating - ansammeln | agreed requirements - vereinbarte Anforderungen | allocation - Zuweisung | ability - Fähigkeit | approval - Genehmigung | attain - erreichen| adjacent - benachbart | 
 > approval of - Freigabemöglichkeit für | 
 ## b
 beyond - darüber hinaus
@@ -17,8 +17,8 @@ further/furthermore - des Weiteren/weiter(e) | feature - merkmal/besonderheit | 
 ## g
 guidance - Orientierungshilfe | gather - versammeln |  
 ## i
-intent - Absicht/vorsehen | improvement - Verbesserung | incorporated - eingebaut | life cycle process - Lebenszyklusprozess | instantaited - instanziert | inaccuracies - Ungenauigkeiten | independent - unabhängig | in addition to - zusätzlich zu/neben dem | incline - neigen
-> inclined surfaces - geneigte Flächen | 
+intent - Absicht/vorsehen | improvement - Verbesserung | incorporated - eingebaut | life cycle process - Lebenszyklusprozess | instantaited - instanziert | inaccuracies - Ungenauigkeiten | independent - unabhängig | in addition to - zusätzlich zu/neben dem | incline - neigen | intended - beabsichtigt | 
+> inclined surfaces - geneigte Flächen | interchangeability - Austauschbarkeit |
 ## j
 judgement - Urteil | jointly - gemeinsam | 
 ## l
@@ -30,14 +30,16 @@ necessary - notwendig |
 ## o
 objectives - Ziele | Organisational Unit - Organisationseinheit | opportunity - Gelegenheit |  obtain - erhalten | 
 ## p
-process capability determination - Prozessfähigkeitsbestimmung | purpose - Zweck | proposals - Vorschläge | predictively - vorrausschauend | process achievement - Prozesserfolge | permit - erlauben | prerequisite - Voraussetzung | proper - richtig | 
+process capability determination - Prozessfähigkeitsbestimmung | purpose - Zweck | proposals - Vorschläge | predictively - vorrausschauend | process achievement - Prozesserfolge | permit - erlauben | prerequisite - Voraussetzung | proper - richtig | pursuant - gemäß | 
 > purpose statement - Zweckerklärung | proper release - richtige Freigabe | 
 ## r
 responding - reagieren | rating - Bewertung | representet by means of a rating - durch ein Rating dargestellt | related to - in Verbindung mit | recommendation - Empfehlung | restrict - beschränken | 
 ## s
-scope - Umfang | subsequent - anschließend | subdivided - unterteilt | supply - liefern |  scale of achievment - Maßstab der Leistung | stakeholder - Interessengruppe | satisfy - erfüllen | service Brake - Betriebsbremse | saveguarding Functions - Sicherungsfunktionen | stipulate - vorschreiben | 
+scope - Umfang | subsequent - anschließend | subdivided - unterteilt | supply - liefern |  scale of achievment - Maßstab der Leistung | stakeholder - Interessengruppe | satisfy - erfüllen | service Brake - Betriebsbremse | saveguarding Functions - Sicherungsfunktionen | stipulate - vorschreiben | solely - einzig und allein | 
 ## t
 tailored - zugeschnitten | to date - bis heute/bisher
+## u
+unintended - unbeabsichtigt | 
 ## v
 various - verschiedene | 
 ## w
