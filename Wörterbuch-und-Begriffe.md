@@ -13,11 +13,11 @@ derived - abgeleitet | distinguish - unterscheiden | decomposition - Zerlegung |
 elicitation - Erhebung | employ - beschäftigen | exploit - ausbeuten | extent of archivement - Umfang der Leistung/Erfüllungsgrad/Erfüllung | evidence - Beweis | evidence of an approach - Hinweise auf einen Ansatz | examination - Untersuchung | established - etabliert | exclusively - ausschließlich | extent - Erfüllungsgrad | encapsulation - Verkapselung | enumeration - Aufzählung | 
 > may be employed - kann/darf beschäftigt werden | evidence kann je nach Kontext auch Nachweis heißen | 
 ## f
-further/furthermore - des Weiteren/weiter(e) | feature - merkmal/besonderheit | fullfillment - Erfüllung | 
+further/furthermore - des Weiteren/weiter(e) | feature - merkmal/besonderheit | fullfillment - Erfüllung | forwarded - weitergeleitet | 
 ## g
 guidance - Orientierungshilfe | gather - versammeln |  
 ## i
-intent - Absicht/vorsehen | improvement - Verbesserung | incorporated - eingebaut | life cycle process - Lebenszyklusprozess | instantaited - instanziert | inaccuracies - Ungenauigkeiten | independent - unabhängig | in addition to - zusätzlich zu/neben dem | incline - neigen | intended - beabsichtigt | 
+intent - Absicht/vorsehen | improvement - Verbesserung | incorporated - eingebaut | life cycle process - Lebenszyklusprozess | instantaited - instanziert | inaccuracies - Ungenauigkeiten | independent - unabhängig | in addition to - zusätzlich zu/neben dem | incline - neigen | intended - beabsichtigt | inspect - prüfen | 
 > inclined surfaces - geneigte Flächen | interchangeability - Austauschbarkeit |
 ## j
 judgement - Urteil | jointly - gemeinsam | 
