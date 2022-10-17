@@ -10,7 +10,7 @@ capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung
 ## d
 derived - abgeleitet | distinguish - unterscheiden | decomposition - Zerlegung | depice - abbilden/darstellen | 
 ## e
-elicitation - Erhebung | employ - beschäftigen | exploit - ausbeuten | extent of archivement - Umfang der Leistung/Erfüllungsgrad/Erfüllung | evidence - Beweis | evidence of an approach - Hinweise auf einen Ansatz | examination - Untersuchung | established - etabliert | exclusively - ausschließlich | extent - Erfüllungsgrad | encapsulation - Verkapselung | enumeration - Aufzählung | 
+elicitation - Erhebung | employ - beschäftigen | exploit - ausbeuten | extent of archivement - Umfang der Leistung/Erfüllungsgrad/Erfüllung | evidence - Beweis | evidence of an approach - Hinweise auf einen Ansatz | examination - Untersuchung | established - etabliert | exclusively - ausschließlich | extent - Erfüllungsgrad | encapsulation - Verkapselung | enumeration - Aufzählung | estimate - schätzen | 
 > may be employed - kann/darf beschäftigt werden | evidence kann je nach Kontext auch Nachweis heißen | 
 ## f
 further/furthermore - des Weiteren/weiter(e) | feature - merkmal/besonderheit | fullfillment - Erfüllung | forwarded - weitergeleitet | 
@@ -33,17 +33,18 @@ objectives - Ziele | Organisational Unit - Organisationseinheit | opportunity - 
 process capability determination - Prozessfähigkeitsbestimmung | purpose - Zweck | proposals - Vorschläge | predictively - vorrausschauend | process achievement - Prozesserfolge | permit - erlauben | prerequisite - Voraussetzung | proper - richtig | pursuant - gemäß | propability - wahrscheinlichkeit | 
 > purpose statement - Zweckerklärung | proper release - richtige Freigabe | 
 ## r
-responding - reagieren | rating - Bewertung | representet by means of a rating - durch ein Rating dargestellt | related to - in Verbindung mit | recommendation - Empfehlung | restrict - beschränken | 
+responding - reagieren | rating - Bewertung | representet by means of a rating - durch ein Rating dargestellt | related to - in Verbindung mit | recommendation - Empfehlung | restrict - beschränken | residual fault - Restfehler |
+< residual - Restwert |
 ## s
-scope - Umfang | subsequent - anschließend | subdivided - unterteilt | supply - liefern |  scale of achievment - Maßstab der Leistung | stakeholder - Interessengruppe | satisfy - erfüllen | service Brake - Betriebsbremse | saveguarding Functions - Sicherungsfunktionen | stipulate - vorschreiben | solely - einzig und allein | sufficient - reicht aus/ausreichend | severty - schwere | 
+scope - Umfang | subsequent - anschließend | subdivided - unterteilt | supply - liefern |  scale of achievment - Maßstab der Leistung | stakeholder - Interessengruppe | satisfy - erfüllen | service Brake - Betriebsbremse | saveguarding Functions - Sicherungsfunktionen | stipulate - vorschreiben | solely - einzig und allein | sufficient - reicht aus/ausreichend | severty - schwere | similar - ähnlich | single point fault - Einzelfehler | 
 ## t
 tailored - zugeschnitten | to date - bis heute/bisher
 ## u
 unintended - unbeabsichtigt | 
 ## v
-various - verschiedene | 
+various - verschiedene | violation - Verstoß | 
 ## w
-weakness - Schwäche | within which - innerhalb welcher | 
+weakness - Schwäche | within which - innerhalb welcher | well trustet - bewährt/gut vertraut | 
 > within - innerhalb | 
 
 ## z
