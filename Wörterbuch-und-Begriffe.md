@@ -1,11 +1,11 @@
 # Eng-De
 ## a
 accordance - Übereinstimmung | according - gemäß | assessment - Bewertung | against a - anhand eines/einer... | appropriate - angemessen | associated - damit verbunden | acquiring - erwerben | asset - Ressource/Anlage | assessor - Gutachter | apply for - beantragen | among other things - unter anderem | adresses - ansprechen/spricht an | approach - Annäherung | absent - abwesend | accumulating - ansammeln | agreed requirements - vereinbarte Anforderungen | allocation - Zuweisung | ability - Fähigkeit | approval - Genehmigung | attain - erreichen| adjacent - benachbart | as a rule - in der Regel | accurrance - auftreten | 
-> approval of - Freigabemöglichkeit für | apply to - gelten für | 
+> approval of - Freigabemöglichkeit für | apply to - gelten für | applied in accordance - entsprechend angewendet | 
 ## b
 beyond - darüber hinaus | by means of - mittels | 
 ## c
-capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung | consists - besteht aus | corresponding - dazugehörigen | covers - deckt ab/abdecken | constitute - bilden | change mechanism - Änderungsmechanismus | constraits - Einschränkungen | clamping force - Klemmkraft | 
+capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung | consists - besteht aus | corresponding - dazugehörigen | covers - deckt ab/abdecken | constitute - bilden | change mechanism - Änderungsmechanismus | constraits - Einschränkungen | clamping force - Klemmkraft | for conducting a ... - zur Durchführung eines/einer | 
 > to be considered - ist zu berücksichtigen
 ## d
 derived - abgeleitet | distinguish - unterscheiden | decomposition - Zerlegung | depice - abbilden/darstellen | 
