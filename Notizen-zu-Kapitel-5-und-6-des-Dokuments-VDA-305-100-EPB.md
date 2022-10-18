@@ -2,7 +2,16 @@
 ## Verantwortlichkeiten, Schnittstellenkoordinierung
 ### Grundsätzliches
 Der OES des HOST und der Bremse erstellen eine eigene System FMEA gemäß der funktionales Verantwortlichkeiten im Kreuzaustausch und berichten dem OEM direkt, über den von ihr verantworteten Anteil.
+## PMHF nach ISO 26262
+### Grundsätzliches
+Folgende Punkte gelten für den Nachweis einer PMHF in Übereinstimmung mit der ISO 26262
+- Die Zuweisung von Sicherheitszielen von jeder Partei ist in Kapitel vier beschrieben.
+- Jede Partei überwacht nur die von ihr ausgelieferte Hardware und bewertet nur die eigenen Messungen um die Sicherheitsziele für die Diagnoseabdecjung zu erreichen.
+- Nur der OEM und hat das recht die einzelnen Bewertungen (PMHF) zu prüfen.
 
+# Kapitel 6 Test Konzept
+## Test Strategie
+Nur der OES ist zur Freigabe des Teile, welches er liefert, berechtigt. Die Umfänge der Austauschbarkeitsspezifischen Tests, beziehen sich auf die Integration von Software zweier OES. Die von der der Zusammenbau Bremse festgelegten Anforderungen an die HOST Hardware, sollten vom ESC OES freigegeben und als Validiierung betrachtet werden. Das V-Modell ist die Basis für die Entwicklung und Freigabe.
 
 # Begriffe
 FMEA - **F** ehler **M** öglichkeits **E** influss **A** nalyse ist eine Methode. Dabei wird bei jedem System jede Fehlerursache betrachtet und jede Fehlerquelle jedes Bauteils untersucht. Sie dient dazu Anhand der Betrachtungen, Gegenmaßnahmen ergreifen zu können, um so jegliche Gefahr zu minimieren.
