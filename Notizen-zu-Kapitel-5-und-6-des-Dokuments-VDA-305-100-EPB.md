@@ -11,7 +11,13 @@ Folgende Punkte gelten für den Nachweis einer PMHF in Übereinstimmung mit der 
 
 # Kapitel 6 Test Konzept
 ## Test Strategie
-Nur der OES ist zur Freigabe des Teile, welches er liefert, berechtigt. Die Umfänge der Austauschbarkeitsspezifischen Tests, beziehen sich auf die Integration von Software zweier OES. Die von der der Zusammenbau Bremse festgelegten Anforderungen an die HOST Hardware, sollten vom ESC OES freigegeben und als Validiierung betrachtet werden. Das V-Modell ist die Basis für die Entwicklung und Freigabe.
+Nur der OES ist zur Freigabe des Teile, welches er liefert, berechtigt. Die Umfänge der Austauschbarkeitsspezifischen Tests, beziehen sich auf die Integration von Software zweier OES. Die von der der Zusammenbau Bremse festgelegten Anforderungen an die HOST Hardware, sollten vom ESC OES freigegeben und als Validierung betrachtet werden. Das V-Modell ist die Basis für die Entwicklung und Freigabe.
+
+## Verifizierung
+Es muss sichergestellt sein, dass die verschiedenen für die Entwicklungsstadien notwendigen Funktionen entsprechend der, mit dem OEM vereinbarten Spezifikationen umgesetzt werden und Fehler so früh, wie möglich erkannt werden. Das wird durch eine zweckmäßige, einmalige Verteilung der Testaufgaben und Verantwortlichkeiten zwischen den OES erreicht, unter der Berücksichtigung der grundsätzlichen Standarts und Qualitätsziele.
+
+## Validierung
+Für den Anwender muss sichergestellt sein, dass die spezifischen Anforderungen die relevante Funktion ausreichend präzise und vollständig beschreibt. Die Validierung wird für die einzelnen Teile, die der OES auf Basis der jeweiligen Anforderungen an jede Baugruppe, einschließlich der vereinbarten Austauschbarkeitsschnittstellen. 
 
 # Begriffe
 FMEA - **F** ehler **M** öglichkeits **E** influss **A** nalyse ist eine Methode. Dabei wird bei jedem System jede Fehlerursache betrachtet und jede Fehlerquelle jedes Bauteils untersucht. Sie dient dazu Anhand der Betrachtungen, Gegenmaßnahmen ergreifen zu können, um so jegliche Gefahr zu minimieren.
