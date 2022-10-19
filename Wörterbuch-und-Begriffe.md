@@ -1,16 +1,16 @@
 # Eng-De
 ## a
-accordance - Übereinstimmung | according - gemäß | assessment - Bewertung | against a - anhand eines/einer... | appropriate - angemessen | associated - damit verbunden | acquiring - erwerben | asset - Ressource/Anlage | assessor - Gutachter | apply for - beantragen | among other things - unter anderem | adresses - ansprechen/spricht an | approach - Annäherung | absent - abwesend | accumulating - ansammeln | agreed requirements - vereinbarte Anforderungen | allocation - Zuweisung | ability - Fähigkeit | approval - Genehmigung/Freigabe | attain - erreichen| adjacent - benachbart | as a rule - in der Regel | accurrance - auftreten | 
+accordance - Übereinstimmung | according - gemäß | assessment - Bewertung | against a - anhand eines/einer... | appropriate - angemessen | associated - damit verbunden | acquiring - erwerben | asset - Ressource/Anlage | assessor - Gutachter | apply for - beantragen | among other things - unter anderem | adresses - ansprechen/spricht an | approach - Annäherung | absent - abwesend | accumulating - ansammeln | agreed requirements - vereinbarte Anforderungen | allocation - Zuweisung | ability - Fähigkeit | approval - Genehmigung/Freigabe | attain - erreichen| adjacent - benachbart | as a rule - in der Regel | accurrance - auftreten | accomplishment - erreichen | assemblies - Baugruppen | 
 > approval of - Freigabemöglichkeit für | apply to - gelten für | applied in accordance - entsprechend angewendet | 
 ## b
 beyond - darüber hinaus | by means of - mittels | 
 ## c
-capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung | consists - besteht aus | corresponding - dazugehörigen | covers - deckt ab/abdecken | constitute - bilden | change mechanism - Änderungsmechanismus | constraits - Einschränkungen | clamping force - Klemmkraft | for conducting a ... - zur Durchführung eines/einer | compliance - Beachten(kann je nach Kontext auch einhalten heißen) | comprise - umfassen | 
+capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung | consists - besteht aus | corresponding - dazugehörigen | covers - deckt ab/abdecken | constitute - bilden | change mechanism - Änderungsmechanismus | constraits - Einschränkungen | clamping force - Klemmkraft | for conducting a ... - zur Durchführung eines/einer | compliance - Beachten(kann je nach Kontext auch einhalten heißen) | comprise - umfassen | carry - tragen | 
 > to be considered - ist zu berücksichtigen
 ## d
-derived - abgeleitet | distinguish - unterscheiden | decomposition - Zerlegung | depice - abbilden/darstellen | 
+derived - abgeleitet | distinguish - unterscheiden | decomposition - Zerlegung | depice - abbilden/darstellen | distribution - Verteilung | 
 ## e
-elicitation - Erhebung | employ - beschäftigen | exploit - ausbeuten | extent of archivement - Umfang der Leistung/Erfüllungsgrad/Erfüllung | evidence - Beweis | evidence of an approach - Hinweise auf einen Ansatz | examination - Untersuchung | established - etabliert | exclusively - ausschließlich | extent - Erfüllungsgrad | encapsulation - Verkapselung | enumeration - Aufzählung | estimate - schätzen | evaluation - bewerten | 
+elicitation - Erhebung | employ - beschäftigen | exploit - ausbeuten | extent of archivement - Umfang der Leistung/Erfüllungsgrad/Erfüllung | evidence - Beweis | evidence of an approach - Hinweise auf einen Ansatz | examination - Untersuchung | established - etabliert | exclusively - ausschließlich | extent - Erfüllungsgrad | encapsulation - Verkapselung | enumeration - Aufzählung | estimate - schätzen | evaluation - bewerten | expedient - zweckmäßig | equivocal - zweideutig | 
 > may be employed - kann/darf beschäftigt werden | evidence kann je nach Kontext auch Nachweis heißen | 
 ## f
 further/furthermore - des Weiteren/weiter(e) | feature - merkmal/besonderheit | fullfillment - Erfüllung | forwarded - weitergeleitet | 
@@ -33,14 +33,14 @@ objectives - Ziele | Organisational Unit - Organisationseinheit | opportunity - 
 process capability determination - Prozessfähigkeitsbestimmung | purpose - Zweck | proposals - Vorschläge | predictively - vorrausschauend | process achievement - Prozesserfolge | permit - erlauben | prerequisite - Voraussetzung | proper - richtig | pursuant - gemäß | propability - wahrscheinlichkeit | proof - Nachweis | 
 > purpose statement - Zweckerklärung | proper release - richtige Freigabe | proving - beweisen | 
 ## r
-responding - reagieren | rating - Bewertung | representet by means of a rating - durch ein Rating dargestellt | related to - in Verbindung mit | recommendation - Empfehlung | restrict - beschränken | residual fault - Restfehler |
-< residual - Restwert |
+responding - reagieren | rating - Bewertung | representet by means of a rating - durch ein Rating dargestellt | related to - in Verbindung mit | recommendation - Empfehlung | restrict - beschränken | residual fault - Restfehler | respective - jeweils/Beziehungsweise | 
+> residual - Restwert |
 ## s
 scope - Umfang | subsequent - anschließend | subdivided - unterteilt | supply - liefern |  scale of achievment - Maßstab der Leistung | stakeholder - Interessengruppe | satisfy - erfüllen | service Brake - Betriebsbremse | saveguarding Functions - Sicherungsfunktionen | stipulate - vorschreiben | solely - einzig und allein | sufficient - reicht aus/ausreichend | severty - schwere | similar - ähnlich | single point fault - Einzelfehler | 
 ## t
 tailored - zugeschnitten | to date - bis heute/bisher
 ## u
-unintended - unbeabsichtigt | 
+unintended - unbeabsichtigt | unequivocal - eindeutig | 
 ## v
 various - verschiedene | violation - Verstoß | 
 ## w
