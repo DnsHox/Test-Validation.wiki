@@ -19,8 +19,8 @@ Es muss sichergestellt sein, dass die verschiedenen für die Entwicklungsstadien
 ## Validierung
 Für den Anwender muss sichergestellt sein, dass die spezifischen Anforderungen die relevante Funktion ausreichend präzise und vollständig beschreibt. Die Validierung wird für die einzelnen Teile, die der OES auf Basis der jeweiligen Anforderungen an jede Baugruppe, einschließlich der vereinbarten Austauschbarkeitsschnittstellen. 
 
-## Teststufen
-Teststufen werden gemäß des V-Modells von dem Softwareentwicklungsprozess abgeleitet. Dabei 
+## Test Stufen
+Die Teststufen werden vom Softwareentwicklungsprozess, gemäß des V-Modells abgeleitet. Das Austauschbarkeitskonzept verlangt keine Hadrwarerelevanten Teststufen zwischen den OES, sodass Hardwarerelevante Teststufen 
 
 # Begriffe
 FMEA - **F** ehler **M** öglichkeits **E** influss **A** nalyse ist eine Methode. Dabei wird bei jedem System jede Fehlerursache betrachtet und jede Fehlerquelle jedes Bauteils untersucht. Sie dient dazu Anhand der Betrachtungen, Gegenmaßnahmen ergreifen zu können, um so jegliche Gefahr zu minimieren.
