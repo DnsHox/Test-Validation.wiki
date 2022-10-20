@@ -33,7 +33,7 @@ objectives - Ziele | Organisational Unit - Organisationseinheit | opportunity - 
 process capability determination - Prozessfähigkeitsbestimmung | purpose - Zweck | proposals - Vorschläge | predictively - vorrausschauend | process achievement - Prozesserfolge | permit - erlauben | prerequisite - Voraussetzung | proper - richtig | pursuant - gemäß | propability - wahrscheinlichkeit | proof - Nachweis | 
 > purpose statement - Zweckerklärung | proper release - richtige Freigabe | proving - beweisen | 
 ## r
-responding - reagieren | rating - Bewertung | representet by means of a rating - durch ein Rating dargestellt | related to - in Verbindung mit | recommendation - Empfehlung | restrict - beschränken | residual fault - Restfehler | respective - jeweils/Beziehungsweise | 
+responding - reagieren | rating - Bewertung | representet by means of a rating - durch ein Rating dargestellt | related to - in Verbindung mit | recommendation - Empfehlung | restrict - beschränken | residual fault - Restfehler | respective - jeweils/Beziehungsweise | remain - bleiben übrig/verbleiben | 
 > residual - Restwert |
 ## s
 scope - Umfang | subsequent - anschließend | subdivided - unterteilt | supply - liefern |  scale of achievment - Maßstab der Leistung | stakeholder - Interessengruppe | satisfy - erfüllen | service Brake - Betriebsbremse | saveguarding Functions - Sicherungsfunktionen | stipulate - vorschreiben | solely - einzig und allein | sufficient - reicht aus/ausreichend | severty - schwere | similar - ähnlich | single point fault - Einzelfehler | 
