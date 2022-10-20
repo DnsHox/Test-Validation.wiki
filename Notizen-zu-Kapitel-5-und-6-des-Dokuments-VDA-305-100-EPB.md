@@ -19,6 +19,9 @@ Es muss sichergestellt sein, dass die verschiedenen für die Entwicklungsstadien
 ## Validierung
 Für den Anwender muss sichergestellt sein, dass die spezifischen Anforderungen die relevante Funktion ausreichend präzise und vollständig beschreibt. Die Validierung wird für die einzelnen Teile, die der OES auf Basis der jeweiligen Anforderungen an jede Baugruppe, einschließlich der vereinbarten Austauschbarkeitsschnittstellen. 
 
+## Teststufen
+Teststufen werden gemäß des V-Modells von dem Softwareentwicklungsprozess abgeleitet. Dabei 
+
 # Begriffe
 FMEA - **F** ehler **M** öglichkeits **E** influss **A** nalyse ist eine Methode. Dabei wird bei jedem System jede Fehlerursache betrachtet und jede Fehlerquelle jedes Bauteils untersucht. Sie dient dazu Anhand der Betrachtungen, Gegenmaßnahmen ergreifen zu können, um so jegliche Gefahr zu minimieren.
 Sie gehört zur Hazard RA _("Hazard Risk Assessment")_, somit Entwicklungsprozess und ist eine Norm. Es gibt Bewertungskataloge für die FMEA Kennwerte. Nur dem OEM wird das Recht eingeräumt, in die einzelnen S-FMEAs Einsicht 
