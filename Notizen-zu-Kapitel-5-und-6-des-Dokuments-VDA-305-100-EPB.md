@@ -20,7 +20,18 @@ Es muss sichergestellt sein, dass die verschiedenen für die Entwicklungsstadien
 Für den Anwender muss sichergestellt sein, dass die spezifischen Anforderungen die relevante Funktion ausreichend präzise und vollständig beschreibt. Die Validierung wird für die einzelnen Teile, die der OES auf Basis der jeweiligen Anforderungen an jede Baugruppe, einschließlich der vereinbarten Austauschbarkeitsschnittstellen. 
 
 ## Test Stufen
-Die Teststufen werden vom Softwareentwicklungsprozess, gemäß des V-Modells abgeleitet. Das Austauschbarkeitskonzept verlangt keine Hadrwarerelevanten Teststufen zwischen den OES, sodass Hardwarerelevante Teststufen 
+Die Teststufen werden vom Softwareentwicklungsprozess, gemäß des V-Modells abgeleitet. Das Austauschbarkeitskonzept verlangt keine Hadrwarerelevanten Teststufen zwischen den OES, sodass Hardwarerelevante Teststufen im Verantwortungsbereich des jeweiligen OES liegen. Gemäß des Austauschbarkeitskonzeptes, sollten Softwaretests für den jeweiligen Lieferumfang ausgeführt werden und sie liegen im Verantwortungsbereich des jeweiligen OES.
+
+## Allgemeines und Festlegung der Teststrategie
+Abhängig vom Entwicklungsstand und vom Reifegrad des Projektes, müssen die Testaktivitäten mit von dem jeweiligen OES mit dem OEM abgestimmt werden und vom OES ausgeführt werden. Der ESC OES und der Bremsen OES sind verantwortlich für das erstellen von Testkonzepten auf Komponentenebene, für ihre Lieferanteile.
+
+## Voraussetzungen für Komponenten und Systemtests
+Wenn die Integrierte Bremse, die Zusammenbau Bremse und den EPB relevanten Teil des ESC umfasst, gibt es Abhängigkeiten zwischen dem ESC System und dem EPB System. Um unabhängig entwickeln zu können (inkl. Tests und Freigabe), sollte die jeweilige Komponente zwischen ESC OES und dem Bremsen OES bei einem vereinbarten Reifegrad ausgetauscht werden. 
+
+Dazu werden die folgenden Komponenten benötigt:
+### vom OEM:
+***
+
 
 # Begriffe
 FMEA - **F** ehler **M** öglichkeits **E** influss **A** nalyse ist eine Methode. Dabei wird bei jedem System jede Fehlerursache betrachtet und jede Fehlerquelle jedes Bauteils untersucht. Sie dient dazu Anhand der Betrachtungen, Gegenmaßnahmen ergreifen zu können, um so jegliche Gefahr zu minimieren.
