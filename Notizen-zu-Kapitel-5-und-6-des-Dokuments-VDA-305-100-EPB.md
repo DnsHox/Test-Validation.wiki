@@ -30,7 +30,21 @@ Wenn die Integrierte Bremse, die Zusammenbau Bremse und den EPB relevanten Teil 
 
 Dazu werden die folgenden Komponenten benötigt:
 ### vom OEM:
-***
+- Sensorspezifikationen von Sensoren, welche für Sequenzsteuerungen innerhalb der Stimulationsmatrix für den OES zur Entwicklung der Sensorsimulation (z. B. PBC Einheit, Radgeschwindigkeitssensoren etc.)
+- Kommunikationsmatrix zur Simulation der Fahrzeugkommunikation und der Bus Simulation durch den OES. Es wird empfohlen diese in ein Standartformat, wie _*dbc*_, _*Autosar XML*_, oder _*Fibex*_ zu überführen.
+
+
+### vom ESC OES:
+- ESC Hardware, abhängig vom Entwicklungsstatus, z. B. Prototypen.
+- HOST Bibliothek (geschützte Version, Basisfunktionen etc.) für den Bremsen OES, zur Integration der PBC Software in den HOST.
+- Toolkette des ESC Zusammenbaus für den Bremsen Zusammenhaus OES zur Integration der PBC Software in den HOST
+- Bereitstellen einer Kommunikationsmatrix zur Restbussimulation an den Bremsen OES in dem vom OEM zur Auftragsvergabe spezifizierten Format zu jedem Software Entwicklungsstand.
+
+### vom Bremsen OES:
+- Aktuatoren der Parkbremse, alternativ eine Lastsimulation zur Entwicklung.
+- PBC Bibliothek, inkl. PBC Paramfile
+
+## Freigabeempfehlung 
 
 
 # Begriffe
@@ -39,3 +53,5 @@ Sie gehört zur Hazard RA _("Hazard Risk Assessment")_, somit Entwicklungsprozes
 zu nehmen, jedoch nicht dem Kreuztauschpartner.
 
 PMHF - **P** roballistische **M** etrik für **H** ardware **F** ehler ist im Endeffekt ein Instrument, mit der sich die Lebensdauer von Hardware einordnen lässt, ähnlich wie bei einer MTTF.  
+
+Sequenz - Aufeinanderfolge von etwas gleichartigem
