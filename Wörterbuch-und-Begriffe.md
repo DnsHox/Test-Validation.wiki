@@ -5,7 +5,7 @@ accordance - Übereinstimmung | according - gemäß | assessment - Bewertung | a
 ## b
 beyond - darüber hinaus | by means of - mittels | 
 ## c
-capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung | consists - besteht aus | corresponding - dazugehörigen | covers - deckt ab/abdecken | constitute - bilden | change mechanism - Änderungsmechanismus | constraits - Einschränkungen | clamping force - Klemmkraft | for conducting a ... - zur Durchführung eines/einer | compliance - Beachten(kann je nach Kontext auch einhalten heißen) | comprise - umfassen | carry - tragen | 
+capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung | consists - besteht aus | corresponding - dazugehörigen | covers - deckt ab/abdecken | constitute - bilden | change mechanism - Änderungsmechanismus | constraits - Einschränkungen | clamping force - Klemmkraft | for conducting a ... - zur Durchführung eines/einer | compliance - Beachten(kann je nach Kontext auch einhalten heißen) | comprise - umfassen | carry - tragen | complait - Beschwerde | 
 > to be considered - ist zu berücksichtigen
 ## d
 derived - abgeleitet | distinguish - unterscheiden | decomposition - Zerlegung | depice - abbilden/darstellen | distribution - Verteilung | 
@@ -28,7 +28,8 @@ monitoring - überwachen | major enhancement - große Verbesserung | mandatory -
 ## n 
 necessary - notwendig |  
 ## o
-objectives - Ziele | Organisational Unit - Organisationseinheit | opportunity - Gelegenheit |  obtain - erhalten | 
+objectives - Ziele | Organisational Unit - Organisationseinheit | opportunity - Gelegenheit |  obtain - erhalten | owing - geschuldet |
+> owing to - Aufgrund von | 
 ## p
 process capability determination - Prozessfähigkeitsbestimmung | purpose - Zweck | proposals - Vorschläge | predictively - vorrausschauend | process achievement - Prozesserfolge | permit - erlauben | prerequisite - Voraussetzung | proper - richtig | pursuant - gemäß | propability - wahrscheinlichkeit | proof - Nachweis | provision - Bestimmung | 
 > purpose statement - Zweckerklärung | proper release - richtige Freigabe | proving - beweisen | 
