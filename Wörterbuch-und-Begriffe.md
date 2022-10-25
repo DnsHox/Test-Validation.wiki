@@ -37,7 +37,7 @@ process capability determination - Prozessfähigkeitsbestimmung | purpose - Zwec
 responding - reagieren | rating - Bewertung | representet by means of a rating - durch ein Rating dargestellt | related to - in Verbindung mit | recommendation - Empfehlung | restrict - beschränken | residual fault - Restfehler | respective - jeweils/Beziehungsweise | remain - bleiben übrig/verbleiben | maturity - die Reife | ## 
 > residual - Restwert |
 ## s
-scope - Umfang | subsequent - anschließend | subdivided - unterteilt | supply - liefern |  scale of achievment - Maßstab der Leistung | stakeholder - Interessengruppe | satisfy - erfüllen | service Brake - Betriebsbremse | saveguarding Functions - Sicherungsfunktionen | stipulate - vorschreiben | solely - einzig und allein | sufficient - reicht aus/ausreichend | severty - schwere | similar - ähnlich | single point fault - Einzelfehler | 
+scope - Umfang | subsequent - anschließend | subdivided - unterteilt | supply - liefern |  scale of achievment - Maßstab der Leistung | stakeholder - Interessengruppe | satisfy - erfüllen | service Brake - Betriebsbremse | saveguarding Functions - Sicherungsfunktionen | stipulate - vorschreiben | solely - einzig und allein | sufficient - reicht aus/ausreichend | severty - schwere | similar - ähnlich | single point fault - Einzelfehler | separate - Trennen |
 ## t
 tailored - zugeschnitten | to date - bis heute/bisher
 ## u
