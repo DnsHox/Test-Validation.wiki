@@ -8,7 +8,7 @@ beyond - darüber hinaus | by means of - mittels |
 capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung | consists - besteht aus | corresponding - dazugehörigen | covers - deckt ab/abdecken | constitute - bilden | change mechanism - Änderungsmechanismus | constraits - Einschränkungen | clamping force - Klemmkraft | for conducting a ... - zur Durchführung eines/einer | compliance - Beachten(kann je nach Kontext auch einhalten heißen) | comprise - umfassen | carry - tragen | complait - Beschwerde | 
 > to be considered - ist zu berücksichtigen
 ## d
-derived - abgeleitet | distinguish - unterscheiden | decomposition - Zerlegung | depice - abbilden/darstellen | distribution - Verteilung | 
+derived - abgeleitet | distinguish - unterscheiden | decomposition - Zerlegung | depice - abbilden/darstellen | distribution - Verteilung | differentiate - unterscheiden |
 ## e
 elicitation - Erhebung | employ - beschäftigen | exploit - ausbeuten | extent of archivement - Umfang der Leistung/Erfüllungsgrad/Erfüllung | evidence - Beweis | evidence of an approach - Hinweise auf einen Ansatz | examination - Untersuchung | established - etabliert | exclusively - ausschließlich | extent - Erfüllungsgrad | encapsulation - Verkapselung | enumeration - Aufzählung | estimate - schätzen | evaluation - bewerten | expedient - zweckmäßig | equivocal - zweideutig | entire scope - Gesamtumfang | 
 > may be employed - kann/darf beschäftigt werden | evidence kann je nach Kontext auch Nachweis heißen | 
