@@ -32,7 +32,7 @@ necessary - notwendig |
 objectives - Ziele | Organisational Unit - Organisationseinheit | opportunity - Gelegenheit |  obtain - erhalten | owing - geschuldet | occurs - tritt ein |
 > owing to - Aufgrund von | occuring - auftreten/
 ## p
-process capability determination - Prozessfähigkeitsbestimmung | purpose - Zweck | proposals - Vorschläge | predictively - vorrausschauend | process achievement - Prozesserfolge | permit - erlauben | prerequisite - Voraussetzung | proper - richtig | pursuant - gemäß | propability - wahrscheinlichkeit | proof - Nachweis | provision - Bestimmung | to prevent - verhindern | prior - frühere | 
+process capability determination - Prozessfähigkeitsbestimmung | purpose - Zweck | proposals - Vorschläge | predictively - vorrausschauend | process achievement - Prozesserfolge | permit - erlauben | prerequisite - Voraussetzung | proper - richtig | pursuant - gemäß | propability - wahrscheinlichkeit | proof - Nachweis | provision - Bestimmung | to prevent - verhindern | prior - frühere | postpone - verschieben | 
 > purpose statement - Zweckerklärung | proper release - richtige Freigabe | properly - richtig | proving - beweisen | 
 
 ## q 
