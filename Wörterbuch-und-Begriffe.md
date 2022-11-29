@@ -11,10 +11,10 @@ capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung
 derived - abgeleitet | distinguish - unterscheiden | decomposition - Zerlegung | depice - abbilden/darstellen | distribution - Verteilung | differentiate - unterscheiden | due to - wegen | 
 > to derive examination questions - Prüfungsfragen abzuleiten | 
 ## e
-elicitation - Erhebung | employ - beschäftigen | exploit - ausbeuten | extent of archivement - Umfang der Leistung/Erfüllungsgrad/Erfüllung | evidence - Beweis | evidence of an approach - Hinweise auf einen Ansatz | examination - Untersuchung | established - etabliert | exclusively - ausschließlich | extent - Erfüllungsgrad | encapsulation - Verkapselung | enumeration - Aufzählung | estimate - schätzen | evaluation - bewerten | expedient - zweckmäßig | equivocal - zweideutig | entire scope - Gesamtumfang | eligible - berechtigt | except - außer | entirely - völlig | 
+elicitation - Erhebung | employ - beschäftigen | exploit - ausbeuten | extent of archivement - Umfang der Leistung/Erfüllungsgrad/Erfüllung | evidence - Beweis | evidence of an approach - Hinweise auf einen Ansatz | examination - Untersuchung | established - etabliert | exclusively - ausschließlich | extent - Erfüllungsgrad | encapsulation - Verkapselung | enumeration - Aufzählung | estimate - schätzen | evaluation - bewerten | expedient - zweckmäßig | equivocal - zweideutig | entire scope - Gesamtumfang | eligible - berechtigt | except - außer | entirely - völlig | Exhaustive - erschöpfend/umfassend | 
 > may be employed - kann/darf beschäftigt werden | evidence kann je nach Kontext auch Nachweis heißen | 
 ## f
-further/furthermore - des Weiteren/weiter(e) | feature - merkmal/besonderheit | fullfillment - Erfüllung | forwarded - weitergeleitet | findings - Ergebnisse | fallibility - Fehlbarkeit | 
+further/furthermore - des Weiteren/weiter(e) | feature - merkmal/besonderheit | fullfillment - Erfüllung | forwarded - weitergeleitet | findings - Ergebnisse | fallibility - Fehlbarkeit | feasible - machbar | 
 ## g
 guidance - Orientierungshilfe | gather - versammeln |  
 ## i
