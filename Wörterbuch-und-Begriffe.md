@@ -1,7 +1,7 @@
 # Eng-De
 ## a
 accordance - Übereinstimmung | according - gemäß | assessment - Bewertung | against a - anhand eines/einer... | appropriate - angemessen | associated - damit verbunden | acquiring - erwerben | asset - Ressource/Anlage | assessor - Gutachter | apply for - beantragen | among other things - unter anderem | adresses - ansprechen/spricht an | approach - Annäherung/Ansatz | absent - abwesend | accumulating - ansammeln | agreed requirements - vereinbarte Anforderungen | allocation - Zuweisung | ability - Fähigkeit | approval - Genehmigung/Freigabe | attain - erreichen| adjacent - benachbart | as a rule - in der Regel | accurrance - auftreten | accomplishment - erreichen | assemblies - Baugruppen | attend - teilnehmen | adapt - sich anpassen | advance - Vorauszahlung | appendices - Anhänge | assurance - Sicherheit | adherence - Einhaltung | acceptance testing - Abnahmeprüfung | along with... - zusammen mit... | ambiguous - zweideutig | 
-> approval of - Freigabemöglichkeit für | apply to - gelten für | apply - anwenden | applied in accordance - entsprechend angewendet | to advance - vorrücken |  
+> approval of - Freigabemöglichkeit für | apply to - gelten für | apply - anwenden | applied in accordance - entsprechend angewendet | to advance - vorrücken |  ambiguity - Mehrdeutigkeit | 
 ## b
 beyond - darüber hinaus | by means of - mittels | 
 ## c
