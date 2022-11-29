@@ -5,7 +5,7 @@ accordance - Übereinstimmung | according - gemäß | assessment - Bewertung | a
 ## b
 beyond - darüber hinaus | by means of - mittels | 
 ## c
-capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung | consists - besteht aus | corresponding - dazugehörigen | covers - deckt ab/abdecken | constitute - bilden | change mechanism - Änderungsmechanismus | constraits - Einschränkungen | clamping force - Klemmkraft | for conducting a ... - zur Durchführung eines/einer | compliance - Beachten(kann je nach Kontext auch einhalten heißen) | comprise - umfassen | carry - tragen | complait - Beschwerde | courseware - Kursunterlagen |  to contribute - beitragen | confidence - Vertrauen | contractual - vertraglich | confirmation - Bestätigung | 
+capability - Fähigkeit | considering - in Anbetracht | conjunction - Verbindung | consists - besteht aus | corresponding - dazugehörigen | covers - deckt ab/abdecken | constitute - bilden | change mechanism - Änderungsmechanismus | constraits - Einschränkungen | clamping force - Klemmkraft | for conducting a ... - zur Durchführung eines/einer | compliance - Beachten(kann je nach Kontext auch einhalten/Konformität heißen) | comprise - umfassen | carry - tragen | complait - Beschwerde | courseware - Kursunterlagen |  to contribute - beitragen | confidence - Vertrauen | contractual - vertraglich | confirmation - Bestätigung | 
 > to be considered - ist zu berücksichtigen
 ## d
 derived - abgeleitet | distinguish - unterscheiden | decomposition - Zerlegung | depice - abbilden/darstellen | distribution - Verteilung | differentiate - unterscheiden |
